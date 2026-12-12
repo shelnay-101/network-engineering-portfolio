@@ -1,3 +1,3 @@
 # Images
 
-Add portfolio screenshots, project diagrams, or other image assets here. The current HTML portfolio does not reference local image files.
+`profile.png` is the portrait shown in the About section. Add project screenshots or topology diagrams here.

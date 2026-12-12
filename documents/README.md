@@ -1,3 +1,3 @@
 # Documents
 
-Add a PDF version of your portfolio or your CV here if you want to keep those files in this repository. No placeholder PDFs have been created.
+`Saw_Shel_Nay_Say_Resume.pdf` is linked from the hero section and footer. Replace it with your newest resume and keep the same file name so the links keep working.

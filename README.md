@@ -29,7 +29,9 @@ network-engineering-portfolio/
 │   ├── css/
 │   │   └── style.css
 │   └── images/
+│       └── profile.png
 └── documents/
+    └── Saw_Shel_Nay_Say_Resume.pdf
 ```
 
 ## Selected projects
@@ -41,9 +43,11 @@ The projects below remain in their own GitHub repositories. This portfolio links
 | Enterprise Network Project | [View repository](https://github.com/shelnay-101/Enterprise-Network-Project) |
 | Spanning Tree Protocol Lab | [View repository](https://github.com/shelnay-101/spanning-tree-protocol-lab) |
 | IPv4 & IPv6 Floating Static Routing | [View repository](https://github.com/shelnay-101/ipv4-ipv6-floating-static-routing-lab) |
-| Multi-Area OSPF Topology | [View repository](https://github.com/shelnay-101/Multi-Area-Network-Topology) |
+| Multi-Area Network Topology | [View repository](https://github.com/shelnay-101/Multi-Area-Network-Topology) |
+| NetHeal (in development) | [View repository](https://github.com/shelnay-101/NetHeal) |
+| CCNA Enterprise Network Mega Lab (in development) | [View repository](https://github.com/shelnay-101/CCNA-Enterprise-Network-Mega-Lab-Independent-Implementation-Troubleshooting) |
 
-Other work shown on the website, including Python network automation and network monitoring/troubleshooting, is marked as developing.
+Projects marked "In development" are still being built and tested.
 
 ## Contact
 
